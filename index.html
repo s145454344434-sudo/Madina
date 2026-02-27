@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Амир Темур — Великое наследие</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Ubuntu:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Ubuntu', sans-serif; background-color: #020617; }
+        .serif { font-family: 'Playfair Display', serif; }
+        .snap-container {
+            height: 100vh;
+            overflow-y: scroll;
+            scroll-snap-type: y mandatory;
+            scroll-behavior: smooth;
+        }
+        .slide {
+            height: 100vh;
+            width: 100%;
+            scroll-snap-align: start;
+            display: flex;
+            position: relative;
+            border-bottom: 1px solid rgba(251, 191, 36, 0.2);
+        }
+        .text-shadow { text-shadow: 2px 2px 4px rgba(0,0,0,0.8); }
+        /* Scrollbarni yashirish */
+        .snap-container::-webkit-scrollbar { display: none; }
+    </style>
+</head>
+<body class="text-gray-100">
+
+    <div class="snap-container">
+        
+        <!-- Слайд 1: ЛЕВО (Текст) | ПРАВО (Фото) - ВВЕДЕНИЕ -->
+        <section class="slide flex-col md:flex-row">
+            <div class="w-full md:w-1/2 p-8 md:p-16 flex flex-col justify-center bg-slate-900 border-r border-amber-500/30">
+                <span class="text-amber-500 font-bold tracking-[0.4em] mb-4 italic">01. ПРОИСХОЖДЕНИЕ</span>
+                <h1 class="serif text-5xl md:text-6xl mb-6 text-white leading-tight">Амир Темур ибн Тарагай</h1>
+                <p class="text-gray-300 leading-relaxed mb-6 text-lg">
+                    Родился 9 апреля 1336 года в селении Ходжа-Илгар (Шахрисабз). Его отец, эмир Мухаммад Тарагай, был знатным представителем тюркского рода Барласов. С ранних лет Темур проявлял выдающиеся способности в обучении, охоте и военном искусстве.
+                </p>
+                <div class="space-y-4">
+                    <p class="bg-amber-900/20 p-4 border-l-4 border-amber-500 text-gray-300">
+                        <b>Интересный факт:</b> Имя "Темур" на тюркских языках означает "Железный". В историю Европы он вошел под именем "Тамерлан" (от персидского Темур-ланг — Темур Хромой), полученного из-за ранения в ногу в молодости.
+                    </p>
+                    <p class="text-gray-400">Уже в 25 лет он стал активным участником политических процессов в Мавераннахре, стремясь избавить край от монгольского гнета.</p>
+                </div>
+            </div>
+            <div class="w-full md:w-1/2 bg-cover bg-center" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/4/4c/Tamerlane_statue_Tashkent.jpg');">
+                <div class="h-full w-full bg-black/30 flex items-end p-10">
+                    <img src="https://turi-uzbekistana.ru/images/news/20181219011803.jpg" alt="">
+                  
+                </div>
+            </div>
+        </section>
+
+        <!-- Слайд 2: ПРАВО (Текст) | ЛЕВО (Фото) - ПРИХОД К ВЛАСТИ -->
+        <section class="slide flex-col md:flex-row-reverse">
+            <div class="w-full md:w-1/2 p-8 md:p-16 flex flex-col justify-center bg-slate-800 border-l border-amber-500/30 text-right">
+                <span class="text-amber-500 font-bold tracking-[0.4em] mb-4 italic">02. ПОЛИТИКА</span>
+                <h1 class="serif text-4xl md:text-5xl mb-6 text-white leading-tight">Создание великой державы</h1>
+                <p class="text-gray-300 leading-relaxed mb-6">
+                    В XIV веке Мавераннахр страдал от феодальной раздробленности. В 1370 году на курултае в Балхе Темур был признан верховным эмиром. Он поставил перед собой цель: создать единое, централизованное государство со столицей в Самарканде.
+                </p>
+                <div class="grid grid-cols-1 gap-4 text-left">
+                    <div class="bg-slate-900/50 p-4 rounded border border-white/10">
+                        <h3 class="text-amber-400 font-bold mb-1 italic">Централизация</h3>
+                        <p class="text-sm text-gray-400">Он объединил разрозненные вилояты и назначил преданных людей правителями, установив строгий контроль.</p>
+                    </div>
+                    <div class="bg-slate-900/50 p-4 rounded border border-white/10">
+                        <h3 class="text-amber-400 font-bold mb-1 italic">Безопасность</h3>
+                        <p class="text-sm text-gray-400">Уничтожение разбойничьих банд на торговых путях привело к расцвету внутренней и внешней торговли.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="w-full md:w-1/2 bg-cover bg-center" style="background-image: url('https://prowalkingtour.com/wp-content/uploads/2021/01/shahrisabz-tamerlane-monument-scaled.jpg');">
+                <div class="h-full w-full bg-black/20 flex items-end p-10">
+                    <img src="https://resize.tripster.ru/vua_X24sKuM_Us7B20BwtQQpYUU=/fit-in/800x600/filters:no_upscale()/https://cdn.tripster.ru/photos/789da383-14fb-4416-8ff9-90a89931d3b7.png" alt="">
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- Слайд 3: ВЕРХ (Текст) | НИЗ (Фото) - АРМИЯ -->
+        <section class="slide flex-col">
+            <div class="h-1/2 p-8 md:p-12 bg-slate-900 flex flex-col justify-center items-center text-center">
+                <span class="text-amber-500 font-bold tracking-[0.4em] mb-4 italic">03. ВООРУЖЕННЫЕ СИЛЫ</span>
+                <h1 class="serif text-4xl md:text-5xl mb-4 text-white uppercase">Непобедимая Армия Темура</h1>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl">
+                    <div class="text-sm border-r border-amber-500/20 px-4">
+                        <h4 class="text-amber-500 font-bold mb-2 uppercase">Структура</h4>
+                        <p class="text-gray-400">Основана на десятичной системе: десятки, сотни, тысячи (кошун) и тумены (10 000 воинов). Каждый воин знал свое место и задачу.</p>
+                    </div>
+                    <div class="text-sm border-r border-amber-500/20 px-4">
+                        <h4 class="text-amber-500 font-bold mb-2 uppercase">Инновации</h4>
+                        <p class="text-gray-400">Темур ввел боевой порядок из 7 частей (канбул), включая мощный резерв, что позволяло наносить удары в решающие моменты боя.</p>
+                    </div>
+                    <div class="text-sm px-4">
+                        <h4 class="text-amber-500 font-bold mb-2 uppercase">Дисциплина</h4>
+                        <p class="text-gray-400">За трусость одного наказывался весь десяток. За храбрость воины получали титулы "Бахадур", земли и трофеи.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="h-1/2 bg-cover bg-center" style="background-image: url('https://warspot-asset.s3.amazonaws.com/articles/pictures/000/033/140/content/ris_11-1db5e6b189ccae538f82875152a4663f.jpg');">
+                <div class="h-full w-full bg-black/40 flex items-center justify-center">
+                    <img src="https://t4.ftcdn.net/jpg/05/31/43/55/360_F_531435586_sKda7TDsiczhtMp2hx9kThsUOgscRvu1.jpg" alt="">
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- Слайд 4: НИЗ (Текст) | ВЕРХ (Фото) - КУЛЬТУРА -->
+        <section class="slide flex-col">
+            <div class="h-1/2 bg-cover bg-top" style="background-image: url('https://static.tildacdn.com/tild3133-3162-4264-a662-356133663435/registan-square-sa.jpg');"></div>
+            <img class="h-[400px]" src="https://ru.suntravel.uz/thumb/2/S78WDboyuGQKWgcfPrW03A/r/d/1588599130.png" alt="">
+            <div class="h-1/2 p-8 md:p-12 bg-slate-950 flex flex-col justify-center items-center text-center">
+                <span class="text-amber-500 font-bold tracking-[0.4em] mb-4 italic">04. ЗОДЧЕСТВО</span>
+                <h1 class="serif text-4xl md:text-5xl mb-4 text-white">Темуридский Ренессанс</h1>
+                <p class="max-w-4xl text-gray-400 leading-relaxed italic border-y border-amber-500/20 py-6">
+                    В Самарканд свозились лучшие зодчие, художники, ученые и поэты со всего мира. Темур считал, что величие государства отражается в его зданиях. Были построены мечеть Биби-Ханым, комплекс Шахи-Зинда, дворец Оксарой в Шахрисабзе. Эти здания по сей день поражают своей геометрической точностью и небесно-голубыми куполами.
+                </p>
+                <p class="mt-4 text-amber-500 font-bold uppercase tracking-widest">Самарканд — Лик Земли</p>
+            </div>
+        </section>
+
+        <!-- Слайд 5: ЛЕВО (Текст) | ПРАВО (Фото) - ДИПЛОМАТИЯ -->
+        <section class="slide flex-col md:flex-row">
+            <div class="w-full md:w-1/2 p-10 md:p-20 flex flex-col justify-center bg-slate-900">
+                <span class="text-amber-500 font-bold tracking-[0.4em] mb-4 italic">05. ДИПЛОМАТИЯ</span>
+                <h1 class="serif text-4xl md:text-5xl mb-8 leading-tight">Мировой лидер XIV века</h1>
+                <div class="space-y-6 text-gray-400">
+                    <p>Амир Темур вел дипломатическую переписку с королями Англии, Франции, Кастилии. Он стремился создать глобальную торговую сеть. Его победа над Баязидом I в битве при Анкаре (1402) фактически спасла Европу от османского завоевания на десятилетия.</p>
+                    <div class="flex items-center space-x-4">
+                        <div class="w-16 h-[1px] bg-amber-500"></div>
+                        <p class="text-amber-500 font-bold italic">Письма королю Франции Шарлю VI</p>
+                    </div>
+                    <p class="text-sm bg-white/5 p-4 rounded italic border border-white/10">"Я желаю, чтобы между нами и нашими государствами процветала торговля, ибо это основа благополучия народов..." — из письма Темура.</p>
+                </div>
+            </div>
+            <div class="w-full md:w-1/2 bg-cover bg-center" style="background-image: url('https://uzbekistan.travel/storage/app/media/uploaded-files/amir.jpg');">
+            </div>
+        </section>
+
+        <!-- Слайд 6: ПРАВО (Текст) | ЛЕВО (Фото) - ТЕМУР ТУЗУКЛАРИ -->
+        <section class="slide flex-col md:flex-row-reverse">
+            <div class="w-full md:w-1/2 p-8 md:p-16 flex flex-col justify-center bg-slate-800">
+                <span class="text-amber-500 font-bold tracking-[0.4em] mb-4 italic">06. ФИЛОСОФИЯ</span>
+                <h1 class="serif text-4xl md:text-5xl mb-6 text-white leading-tight">"Уложения Темура"</h1>
+                <p class="text-gray-300 leading-relaxed mb-6">
+                    Это историко-правовой трактат, написанный самим Сахибкираном. Книга содержит правила управления государством, армией и обществом. Темур считал, что правитель должен быть справедливым, милосердным к слабым и твердым в исполнении закона.
+                </p>
+                <ul class="text-gray-400 space-y-4">
+                    <li class="flex items-center"><span class="w-2 h-2 bg-amber-500 mr-3"></span> 12 качеств правителя</li>
+                    <li class="flex items-center"><span class="w-2 h-2 bg-amber-500 mr-3"></span> Принцип "Справедливость — основа власти"</li>
+                    <li class="flex items-center"><span class="w-2 h-2 bg-amber-500 mr-3"></span> Система отчетности чиновников перед народом</li>
+                </ul>
+            </div>
+            <div class="w-full md:w-1/2 bg-cover bg-center" style="background-image: url('https://nomads-life.com/wp-content/uploads/2024/05/Amir-Temur-monument-1024x764.jpg');">
+                <div class="h-full w-full bg-black/40 flex items-center justify-center p-10">
+                    <div class="border-4 border-amber-500/50 p-6 text-center">
+                        <p class="serif text-2xl text-white italic">"Сила — в справедливости!"</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Слайд 7: ВЕРХ (Текст) | НИЗ (Фото) - КОНЕЦ ПУТИ -->
+        <section class="slide flex-col">
+            <div class="h-1/2 p-8 md:p-12 bg-slate-900 flex flex-col justify-center text-center">
+                <span class="text-amber-500 font-bold tracking-[0.4em] mb-2 italic">07. ПОСЛЕДНИЙ ПУТЬ</span>
+                <h1 class="serif text-4xl md:text-5xl mb-4 text-white">Вечный покой в Гур-Эмире</h1>
+                <p class="max-w-4xl mx-auto text-gray-400 leading-relaxed">
+                    Амир Темур скончался 18 февраля 1405 года в городе Отрар во время похода на Китай. Его тело было перевезено в Самарканд и захоронено в мавзолее Гур-Эмир. На его надгробии из темно-зеленого нефрита высечены слова о его величии и происхождении. Его смерть стала началом конца великой империи, но его имя осталось бессмертным.
+                </p>
+            </div>
+            <div class="h-1/2 bg-cover bg-center border-t-2 border-amber-500" style="background-image: url('https://www.orexca.com/img/uzbekistan/samarkand/gur-emir-mausoleum/gur-emir-mausoleum.jpg');">
+                <div class="h-full w-full bg-black/30 flex items-end justify-center p-6">
+                    <p class="text-white bg-black/60 px-4 py-2 italic">Мавзолей Гур-Эмир — усыпальница Темуридов</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Слайд 8: ФИНАЛ (ИТОГИ) -->
+        <section class="slide flex items-center justify-center bg-gradient-to-b from-slate-950 to-amber-950 p-10">
+            <div class="max-w-5xl w-full grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+                <div class="text-left">
+                    <h2 class="text-amber-500 font-bold tracking-[0.5em] mb-6 uppercase">Слайд 8: Наследие</h2>
+                    <h1 class="serif text-5xl md:text-7xl mb-8 text-white">Живая Память</h1>
+                    <p class="text-lg text-gray-300 mb-8 leading-relaxed">
+                        Сегодня Амир Темур — символ государственной независимости Узбекистана. В Ташкенте, Самарканде и Шахрисабзе установлены величественные памятники. Учрежден орден "Амир Темур", открыт Государственный музей истории Темуридов.
+                    </p>
+                    <p class="text-amber-500 font-bold italic">"Гордитесь своими предками, чтобы стать достойными потомками!"</p>
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <img src="https://mir-s3-cdn-cf.behance.net/projects/404/df9d6c147578375.Y3JvcCwxMzA5LDEwMjQsNDUsMA.png" class="rounded shadow-lg border border-amber-500/30">
+                    <img src="https://samarkand.uz/uploads/news_foto/2022/04/photo_2024-04-09_10-03-41.jpg?1712639878604" class="rounded shadow-lg border border-amber-500/30 mt-8">
+                </div>
+            </div>
+            <div class="absolute bottom-10 text-gray-500 text-xs tracking-widest uppercase"></div>
+        </section>
+
+    </div>
+
+    <!-- Индикатор Скролла (Bounce effekt) -->
+    <div class="fixed bottom-10 right-10 flex flex-col items-center animate-bounce opacity-30 pointer-events-none z-50">
+        <div class="w-[2px] h-12 bg-amber-500"></div>
+    </div>
+
+</body>
+</html>
